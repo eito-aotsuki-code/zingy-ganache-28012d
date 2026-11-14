@@ -8,6 +8,11 @@ h1 {
   font-family: Courier New, Consolas;
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 p {
   color: rgb(0, 50, 96);
   font-size: 18px;
@@ -113,5 +118,91 @@ footer {
   .interest-item {
     min-width: 100%;
   }
+
+  html {
+  font-size: 16px;
+}
+
+
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  margin: 0;
+}
+
+main {
+  width: min(90%, 1000px);
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+
+h2 {
+  font-size: 1.75rem;
+}
+
+
+h3 {
+  font-size: 1.25rem;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+  background-color: #0f8128;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+}
+
+@media (min-width: 700px) {
+  nav {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+/* Mobile-first: stacked */
+.interest-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.interest-item {
+  padding: 1.5rem;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+}
+
+/* Tablet and up: side by side */
+@media (min-width: 700px) {
+  .interest-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .interest-item {
+    flex: 1 1 250px;
+  }
+}
+
+.gallery img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+
 }
 
