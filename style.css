@@ -118,6 +118,7 @@ footer {
   .interest-item {
     min-width: 100%;
   }
+}
 
   html {
   font-size: 16px;
@@ -127,7 +128,7 @@ footer {
 body {
   font-family: system-ui, sans-serif;
   line-height: 1.5;
-  margin: 0;
+  margin: 0 auto;
 }
 
 main {
@@ -204,5 +205,10 @@ nav a {
 
 
 
+video {
+  display: block;
+  width: min(100%, 600px);
+  height: auto;
+  margin: 1rem auto;
 }
 
